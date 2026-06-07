@@ -52,7 +52,7 @@ to connect to their ISP who is providing PPPoE based services.
 
 4.  Add the following line to /etc/ppp/options:
 
-    plugin rp-pppoe.so
+    plugin pppoe.so
 
     The effect of this line is simply to make "eth0", "eth1",
     ....,"ethx" all valid device names for pppd (just like ttyS0,
@@ -60,7 +60,7 @@ to connect to their ISP who is providing PPPoE based services.
 
 5.  Add the necessary authentication options to your pppd
     configuration (i.e. PAP/CHAP information).  If you wish to
-    maintain seperate configurations for different devices you may
+    maintain separate configurations for different devices you may
     place configuration options in device-specific configuration
     files: /etc/ppp/options.devname (devname=ttyS0, ttyS1, eth0, eth1
     or any other valid device name).

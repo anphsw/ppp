@@ -1,4 +1,3 @@
-.\"	@(#) $Id: pppstats.8,v 1.4 2004/11/13 12:22:49 paulus Exp $
 .TH PPPSTATS 8 "26 June 1995"
 .SH NAME
 pppstats \- print PPP statistics
@@ -6,6 +5,8 @@ pppstats \- print PPP statistics
 .B pppstats
 [
 .B \-a
+] [
+.B \-d
 ] [
 .B \-v
 ] [
@@ -40,6 +41,9 @@ Display absolute values rather than deltas.  With this option, all
 reports show statistics for the time since the link was initiated.
 Without this option, the second and subsequent reports show statistics
 for the time since the last report.
+.TP
+.B \-d
+Show data rate (kB/s) instead of bytes.
 .TP
 .B \-c \fIcount
 Repeat the display

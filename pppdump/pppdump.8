@@ -1,4 +1,3 @@
-.\"	@(#) $Id: pppdump.8,v 1.2 2004/11/13 12:22:49 paulus Exp $
 .TH PPPDUMP 8 "1 April 1999"
 .SH NAME
 pppdump \- convert PPP record file to readable format
@@ -12,6 +11,8 @@ pppdump \- convert PPP record file to readable format
 .B \-d
 ]] [
 .B \-r
+] [
+.B \-a
 ] [
 .B \-m \fImru
 ] [
@@ -53,6 +54,9 @@ or Deflate methods.
 Reverses the direction indicators, so that `sent' is printed for
 bytes or packets received, and `rcvd' is printed for bytes or packets
 sent.
+.TP
+.B \-a
+Prints absolute times.
 .TP
 .B \-m \fImru
 Use \fImru\fR as the MRU (maximum receive unit) for both directions of
